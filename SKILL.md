@@ -1,9 +1,9 @@
 ---
-name: ghl-navegador
+name: ghl-expert
 description: Usar cuando haya que crear, cambiar o revisar algo dentro de GoHighLevel (GHL, HighLevel, LeadConnector) desde el navegador — workflows, pipelines y etapas, formularios, encuestas, funnels, calendarios, Custom Values, etiquetas o campos — o cuando en GHL un workflow no se dispara, entra dos veces, no guarda el cambio, un funnel sigue enseñando la versión vieja o un correo sale con variables vacías.
 ---
 
-# GHL por el navegador
+# GHL Expert
 
 Claude trabaja dentro de la cuenta de GHL del usuario con el navegador de gstack (`/browse`), como lo
 haría una persona, pero sin olvidarse de las trampas de la interfaz. **Principio:** se monta lo que el
@@ -21,7 +21,7 @@ Requisito: gstack instalado en `~/.claude/skills/gstack` (https://github.com/gar
    primero en un archivo, y el usuario lo aprueba. La interfaz de GHL nunca es la fuente de los textos.
 3. **Sesión.** El usuario entra él mismo, con su contraseña y su 2FA:
    ```bash
-   bash ~/.claude/skills/ghl-navegador/abrir-ghl.sh
+   bash ~/.claude/skills/ghl-expert/abrir-ghl.sh
    ```
    Espera a que diga en el chat que ya está dentro de la sub-cuenta. Después, en cada comando:
    ```bash
